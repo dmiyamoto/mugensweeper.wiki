@@ -1,0 +1,3 @@
+## Mugensweeperについて
+
+[ゲームシナリオ](GameScenario.md)
